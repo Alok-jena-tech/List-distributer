@@ -1,0 +1,191 @@
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between; /* heading left, button right */
+  align-items: center; /* vertically center */
+  margin-bottom: 16px; /* spacing below */
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.addBtn {
+  background-color: #10b981;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #059669;
+}
+
+.tableWrapper {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #4b5563;
+  text-align: left;
+}
+
+.thead {
+  background-color: #f3f4f6;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #374151;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.row:hover {
+  background-color: #f9fafb;
+}
+
+.boldText {
+  font-weight: 600;
+  color: #111827;
+}
+
+.viewBtn {
+  background-color: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.viewBtn:hover {
+  background-color: #1e40af;
+}
+
+.noData {
+  text-align: center;
+  padding: 16px;
+  color: #6b7280;
+}
+
+
+/* Modal Styles */
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.taskTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  color: #374151;
+}
+
+.taskTable th,
+.taskTable td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.taskTable th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+
+.taskTable tr:hover {
+  background-color: #f9fafb;
+}
+
+/* add agent model */
+.addBtn {
+  background-color: #10b981;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.addBtn:hover {
+  background-color: #059669;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.form input {
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.submitBtn {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background-color: #1e40af;
+}
+
+
