@@ -21,7 +21,7 @@ This project demonstrates file upload handling, CSV/Excel parsing, task distribu
 ---
 
 ## Tech Stack
-- **Frontend:** React.js, Tailwind CSS, JavaScript  
+- **Frontend:** React.js, Mudular CSS, JavaScript  
 - **Backend:** Node.js, Express.js  
 - **Database:** MongoDB  
 - **Authentication:** JWT  
@@ -36,14 +36,17 @@ https://drive.google.com/file/d/1UsBTXL1sSXQeldN7ih_aY68BQfajOxva/view?usp=drive
 
 ## Installation
 
-1. **Clone the repository**
+**Clone the repository**
    https://github.com/Alok-jena-tech/List-distributer.git
-2.**Backend setup**
+## Backend Setup
+```bash
 cd backend
 npm install
-3.**Frontend setup**
-   cd ../frontend
+
+##Frontend setup
+cd ../frontend
 npm install
+
 4.**Environment Variable backend**
    -PORT
    -MONGO_URL
