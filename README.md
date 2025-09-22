@@ -33,10 +33,7 @@ This project demonstrates file upload handling, CSV/Excel parsing, task distribu
 ## Demo
 video link
 
-![Dashboard Screenshot](screenshots/dashboard.png)  
-![Task Modal Screenshot](screenshots/tasks.png)  
-
----
+https://drive.google.com/file/d/1UsBTXL1sSXQeldN7ih_aY68BQfajOxva/view?usp=drive_link
 
 ## Installation
 
