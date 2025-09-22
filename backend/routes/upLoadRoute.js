@@ -75,7 +75,7 @@ router.post("/uploads", upload.single("file"), auth, async (req, res) => {
 
     res.status(200).json({ message: "File uploaded and tasks distributed",status:200});
   } catch (error) {
-    res.status(500).json({ message: error.message });
+    res.status(500).json({ message: "server error" });
   }
 });
 module.exports = router;
