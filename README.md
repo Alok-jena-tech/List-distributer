@@ -41,6 +41,47 @@ video link
 ## Installation
 
 1. **Clone the repository**
-2. 
-git clone https://github.com/yourusername/task-distribution.git
-cd task-distribution
+   https://github.com/Alok-jena-tech/List-distributer.git
+2.**Backend setup**
+cd backend
+npm install
+3.**Frontend setup**
+   cd ../frontend
+npm install
+4.**Environment Variable backend**
+   PORT
+   MONGO_URL
+   JWT_SECRET
+5. **Environment Variable frontend**
+    VITE_BACKEND_URL
+6.   **Running the App**
+        for backend cd backend
+            npm run dev
+        for frontend cd frontend
+            npm run dev
+
+**Usage**
+
+Login as an admin (you can create an initial admin manually in MongoDB).
+Navigate to the Admin Dashboard.
+Add agents using the "Add New Agent" button.
+Upload a CSV/XLS/XLSX file containing tasks.
+View distributed tasks for each agent by clicking "View Tasks".
+     
+  **Examples**
+
+CSV Format: 
+FirstName,Phone,Notes
+John,9876543210,Task note 1
+Alice,1234567890,Task note 2
+Bob,5678901234,Task note 3
+
+**Acknowledgements**
+
+Multer for file uploads
+csv-parse for CSV parsing
+xlsx for Excel parsing
+MongoDB for database management
+sooner for toast
+
+   
