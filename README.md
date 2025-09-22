@@ -30,9 +30,8 @@ This project demonstrates file upload handling, CSV/Excel parsing, task distribu
 
 ---
 
-## Demo
+## Demo 
 video link
-
 https://drive.google.com/file/d/1UsBTXL1sSXQeldN7ih_aY68BQfajOxva/view?usp=drive_link
 
 ## Installation
@@ -46,16 +45,16 @@ npm install
    cd ../frontend
 npm install
 4.**Environment Variable backend**
-   PORT
-   MONGO_URL
-   JWT_SECRET
+   -PORT
+   -MONGO_URL
+   -JWT_SECRET
 5. **Environment Variable frontend**
-    VITE_BACKEND_URL
+   -VITE_BACKEND_URL
 6.   **Running the App**
-        for backend cd backend
-            npm run dev
-        for frontend cd frontend
-            npm run dev
+   -for backend cd backend
+   -npm run dev
+   -for frontend cd frontend
+   -npm run dev
 
 **Usage**
 
