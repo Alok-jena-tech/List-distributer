@@ -1,8 +1,9 @@
 import { fetchData } from "./api";
 
-    const token = JSON.parse(localStorage.getItem("token")); 
 
 export const getAllAgentsData = async () => {
+   const token=JSON.parse(localStorage.getItem("token"))
+    if (!token) throw new Error("No token found");
   try {
     const response = await fetchData("agent", {
       method: "GET",
@@ -18,6 +19,8 @@ export const getAllAgentsData = async () => {
 };
 
 export const getTasksByAgentId=async(id)=>{
+   const token=JSON.parse(localStorage.getItem("token"))
+    if (!token) throw new Error("No token found");
   try{
     const response = await fetchData(`agent/task/${id}`, {
       method: "GET",
@@ -33,12 +36,14 @@ export const getTasksByAgentId=async(id)=>{
 }
 
 export const createNewAgent = async (data) => {
+   const token=JSON.parse(localStorage.getItem("token"))
+    if (!token) throw new Error("No token found");
   try {
     const response = await fetchData("agent", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization:`Bearer ${token}`
+       Authorization: `Bearer ${token}`,
       },
       body: JSON.stringify(data),
     });

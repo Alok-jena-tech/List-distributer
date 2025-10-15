@@ -54,13 +54,13 @@ router.post("/uploads", upload.single("file"), auth, async (req, res) => {
       return newObj;
     }
 
-    tasks = tasks.map(normalizeKeys);
-
-    tasks = tasks.map((t) => ({
+    
+    tasks = tasks.map(normalizeKeys).map((t) => ({
       firstName: t.firstname,
       phone: t.phone,
       notes: t.notes,
     }));
+
 
     // Get all agents
     const agents = await Agent.find();
@@ -70,12 +70,13 @@ router.post("/uploads", upload.single("file"), auth, async (req, res) => {
 
     // Distribute tasks
     const distributed = await distributeTasks(tasks, agents, req.user._id);
+    console.log("distributed goint", distributed);
     // Save to DB
     await ListItem.insertMany(distributed);
 
     res.status(200).json({ message: "File uploaded and tasks distributed",status:200});
   } catch (error) {
-    res.status(500).json({ message: "server error" });
+    res.status(500).json({ message: "server error123" });
   }
 });
 module.exports = router;

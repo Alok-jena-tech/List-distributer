@@ -12,7 +12,7 @@ const seedLoginData = async () => {
   try {
     await User.deleteMany();
     await ListItem.deleteMany();
-    // await Agent.deleteMany();
+    await Agent.deleteMany();
     
     const user = await User.create({
       name: "Admin user",
